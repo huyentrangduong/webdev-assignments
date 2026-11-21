@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Participants</title>
+</head>
+<body>
+    <h1>Participant List</h1>
+    <ol id="participants"></ol>
+
+    <script>
+        const n = Number(prompt("How many participants?"));
+        const participants = [];
+
+        for (let i = 0; i < n; i++) {
+            const name = prompt("Enter participant " + (i + 1));
+            participants.push(name);
+        }
+
+        participants.sort((a, b) => a.localeCompare(b));
+
+        const list = document.querySelector("#participants");
+
+        for (let i = 0; i < participants.length; i++) {
+            const li = document.createElement("li");
+            li.textContent = participants[i];
+            list.appendChild(li);
+        }
+    </script>
+</body>
+</html>
