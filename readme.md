@@ -21,11 +21,11 @@ Add notes about any problems or extra features here.
 
 _This list is updated automatically by the Metropolia ICT extension._
 
-### HTML and CSS: company website (5 / 8 points)
+### HTML and CSS: company website (5.2 / 8 points)
 
 - 1. Company website: ✔ completed, 4/4 test points (`html-css/index.html`)
 - 2. Get feedback from the HTML+CSS checker: ✔ completed, 1/1 test points (`html-css/`)
-- 3. Publish, push and submit your links: ✘ not completed yet, 0/3 test points
+- 3. Publish, push and submit your links: ◐ partially completed, 0.2/3 test points
 
 ### JS modules 1 and 2: Interactive programs and control structures (28.5 / 30 points)
 
@@ -75,5 +75,15 @@ _This list is updated automatically by the Metropolia ICT extension._
 - 1. Prime number service: ✔ completed, 1/1 test points (`flask/`)
 - 2. English-Finnish dictionary: ✔ completed, 1/1 test points (`flask/`)
 - 3. Add words to the dictionary: ✔ completed, 1/1 test points (`flask/`)
+
+### JS module 5: AJAX (21.5 / 23 points)
+
+- 1. TV series search form: ✔ completed, 2/2 test points (`js-5/assignment-1/assignment-1.html`)
+- 2. Fetch the search results: ✔ completed, 3/3 test points (`js-5/assignment-2/assignment-2.js`)
+- 3. Show the results on the page: ✔ completed, 7/7 test points (`js-5/assignment-3/assignment-3.js`)
+- 4. Default image: ✔ completed, 2/2 test points (`js-5/assignment-4/assignment-4.js`)
+- 5. A random Chuck Norris joke: ✔ completed, 2/2 test points (`js-5/assignment-5/assignment-5.js`)
+- 6. Search jokes: ✔ completed, 4/4 test points (`js-5/assignment-6/assignment-6.js`)
+- 7. Publish, push and submit your links: ◐ partially completed, 1.5/3 test points
 
 <!-- metropolia:progress:end -->
